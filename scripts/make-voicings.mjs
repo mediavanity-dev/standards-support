@@ -73,7 +73,7 @@ ${legend}
 ${cards}
 </div>
 <h2>The whole chart, in any key</h2>
-<p>These are the voicings the <b>Standards</b> app shows for this tune. In the app you get the full chart, bar by bar, in any key and for guitar, piano or a horn part, with playback to practise over. ${esc(t.t)} is one of its 30 free tunes; Pro adds 129 more.</p>
+<p>These are the voicings the <b>Standards</b> app shows for this tune. In the app you get the full chart, bar by bar, in any key and for guitar, piano or a horn part, with playback to practice over. ${esc(t.t)} is one of its 30 free tunes; Pro adds 129 more.</p>
 ${badge}
 <p><a href="./">Voicings for nine more standards</a></p>
 ` + foot);
